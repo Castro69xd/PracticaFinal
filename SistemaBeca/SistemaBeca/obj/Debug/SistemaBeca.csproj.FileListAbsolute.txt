@@ -1,0 +1,14 @@
+C:\Users\castro\Downloads\SistemaBeca\SistemaBeca\SistemaBeca\bin\Debug\SistemaBeca.exe.config
+C:\Users\castro\Downloads\SistemaBeca\SistemaBeca\SistemaBeca\bin\Debug\SistemaBeca.exe
+C:\Users\castro\Downloads\SistemaBeca\SistemaBeca\SistemaBeca\bin\Debug\SistemaBeca.pdb
+C:\Users\castro\Downloads\SistemaBeca\SistemaBeca\SistemaBeca\obj\Debug\SistemaBeca.csproj.AssemblyReference.cache
+C:\Users\castro\Downloads\SistemaBeca\SistemaBeca\SistemaBeca\obj\Debug\SistemaBeca.csproj.CoreCompileInputs.cache
+C:\Users\castro\Downloads\SistemaBeca\SistemaBeca\SistemaBeca\obj\Debug\SistemaBeca.exe
+C:\Users\castro\Downloads\SistemaBeca\SistemaBeca\SistemaBeca\obj\Debug\SistemaBeca.pdb
+C:\Users\castro\Documents\PraticaFinal\SistemaBeca\SistemaBeca\bin\Debug\SistemaBeca.exe.config
+C:\Users\castro\Documents\PraticaFinal\SistemaBeca\SistemaBeca\bin\Debug\SistemaBeca.exe
+C:\Users\castro\Documents\PraticaFinal\SistemaBeca\SistemaBeca\bin\Debug\SistemaBeca.pdb
+C:\Users\castro\Documents\PraticaFinal\SistemaBeca\SistemaBeca\obj\Debug\SistemaBeca.csproj.AssemblyReference.cache
+C:\Users\castro\Documents\PraticaFinal\SistemaBeca\SistemaBeca\obj\Debug\SistemaBeca.csproj.CoreCompileInputs.cache
+C:\Users\castro\Documents\PraticaFinal\SistemaBeca\SistemaBeca\obj\Debug\SistemaBeca.exe
+C:\Users\castro\Documents\PraticaFinal\SistemaBeca\SistemaBeca\obj\Debug\SistemaBeca.pdb
